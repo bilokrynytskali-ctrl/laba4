@@ -1,0 +1,64 @@
+.body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    width: 240px;
+    background-color: rgb(255, 252, 249);
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.p b {
+  text-decoration: underline;
+}
+
+.p{
+    font-weight: bold;
+    font-size: 11px;
+    margin-top: 10px;
+    color: #555;
+}
+
+.img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.edit {
+    background-color: white;     
+    color: blue;                
+    border: 2px solid blue;    
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit:hover {
+    color: white;
+    background-color: blue;      
+    box-shadow: 0 4px 10px rgba(0, 0, 255, 0.4);               
+}
+
+.delete{
+    background-color: white;
+    color: red;
+    border: 2px solid red;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete:hover{
+    color: white;
+    background-color: red;
+    box-shadow: 0 4px 10px rgb(255, 0, 0)
+}
