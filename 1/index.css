@@ -1,0 +1,75 @@
+.pc-case-container {
+    width: 240px;
+    height: 400px;
+    background-color: #f0f4f8;
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.pc-case-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 0 auto 12px;
+    display: block;
+    border-radius: 8px;
+}
+
+.pc-case-title {
+    font-size: 16px; /* виправлено з none */
+    margin-bottom: 10px;
+}
+
+.pc-case-specs {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px;
+}
+
+.spec-item {
+    font-size: 14px; /* виправлено з 14 px */
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.pc-case-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-edit,
+.btn-delete {
+    width: 100px; /* збільшено ширину кнопок */
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #ffffff;
+    color: rgb(42, 169, 0);
+    border: 1px solid rgb(42, 169, 0);
+}
+
+.btn-edit:hover {
+    background-color: #45a049;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+.btn-delete {
+    background-color: #fbf9f9;
+    color: rgb(255, 0, 0);
+    border: 1px solid rgb(255, 0, 0);
+}
+
+.btn-delete:hover {
+    background-color: #d32f2f;
+    color: #ffffff;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
